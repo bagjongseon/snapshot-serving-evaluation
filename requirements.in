@@ -1,0 +1,10 @@
+# V2 runtime and local stub generation, Python 3.12
+googleapis-common-protos==1.70.0
+grpcio==1.71.0
+grpcio-status==1.71.0
+grpcio-tools==1.71.0
+openai==2.54.0
+pillow==12.3.0
+protobuf==5.29.5
+pydantic==2.13.5
+pydantic-settings==2.15.0
